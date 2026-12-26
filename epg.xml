@@ -15454,10 +15454,6 @@
     <title lang="zh">中国文艺</title>
     <desc lang="zh">欢迎使用</desc>
   </programme>
-  <programme start="20261227013000 +0800" channel="CGTN阿语" stop="20261227020000 +0800">
-    <title lang="zh">中国文艺</title>
-    <desc lang="zh">欢迎使用</desc>
-  </programme>
   <programme start="20261227020000 +0800" channel="CGTN阿语" stop="20261227023000 +0800">
     <title lang="zh">中国之旅</title>
     <desc lang="zh">欢迎使用</desc>
@@ -15539,6 +15535,10 @@
     <desc lang="zh">欢迎使用</desc>
   </programme>
   <programme start="20261227123000 +0800" channel="CGTN阿语" stop="20261227131500 +0800">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">欢迎使用</desc>
+  </programme>
+  <programme start="20261227131500 +0800" channel="CGTN阿语" stop="20261227140000 +0800">
     <title lang="zh">剧场</title>
     <desc lang="zh">欢迎使用</desc>
   </programme>
@@ -15775,10 +15775,6 @@
     <title lang="zh">缤纷中国</title>
     <desc lang="zh">欢迎使用</desc>
   </programme>
-  <programme start="20261227013000 +0800" channel="CGTN俄语" stop="20261227020000 +0800">
-    <title lang="zh">缤纷中国</title>
-    <desc lang="zh">欢迎使用</desc>
-  </programme>
   <programme start="20261227020000 +0800" channel="CGTN俄语" stop="20261227023000 +0800">
     <title lang="zh">欧亚时间</title>
     <desc lang="zh">欢迎使用</desc>
@@ -15869,6 +15865,10 @@
   </programme>
   <programme start="20261227130000 +0800" channel="CGTN俄语" stop="20261227133000 +0800">
     <title lang="zh">旅游指南</title>
+    <desc lang="zh">欢迎使用</desc>
+  </programme>
+  <programme start="20261227133000 +0800" channel="CGTN俄语" stop="20261227140000 +0800">
+    <title lang="zh">缤纷中国</title>
     <desc lang="zh">欢迎使用</desc>
   </programme>
   <programme start="20261227133000 +0800" channel="CGTN俄语" stop="20261227140000 +0800">
@@ -16086,10 +16086,6 @@
     <title lang="zh">剧场</title>
     <desc lang="zh">欢迎使用</desc>
   </programme>
-  <programme start="20261227010000 +0800" channel="CGTN法语" stop="20261227014500 +0800">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">欢迎使用</desc>
-  </programme>
   <programme start="20261227014500 +0800" channel="CGTN法语" stop="20261227023000 +0800">
     <title lang="zh">味道</title>
     <desc lang="zh">欢迎使用</desc>
@@ -16156,6 +16152,10 @@
   </programme>
   <programme start="20261227130000 +0800" channel="CGTN法语" stop="20261227133000 +0800">
     <title lang="zh">综合新闻</title>
+    <desc lang="zh">欢迎使用</desc>
+  </programme>
+  <programme start="20261227133000 +0800" channel="CGTN法语" stop="20261227141500 +0800">
+    <title lang="zh">纪录片</title>
     <desc lang="zh">欢迎使用</desc>
   </programme>
   <programme start="20261227133000 +0800" channel="CGTN法语" stop="20261227141500 +0800">
@@ -16596,10 +16596,6 @@
     <title lang="zh">寻味中国</title>
     <desc lang="zh">欢迎使用</desc>
   </programme>
-  <programme start="20261227013000 +0800" channel="CGTN西语" stop="20261227014500 +0800">
-    <title lang="zh">寻味中国</title>
-    <desc lang="zh">欢迎使用</desc>
-  </programme>
   <programme start="20261227014500 +0800" channel="CGTN西语" stop="20261227020000 +0800">
     <title lang="zh">中国通</title>
     <desc lang="zh">欢迎使用</desc>
@@ -16694,6 +16690,10 @@
   </programme>
   <programme start="20261227130000 +0800" channel="CGTN西语" stop="20261227133000 +0800">
     <title lang="zh">综合新闻</title>
+    <desc lang="zh">欢迎使用</desc>
+  </programme>
+  <programme start="20261227133000 +0800" channel="CGTN西语" stop="20261227134500 +0800">
+    <title lang="zh">寻味中国</title>
     <desc lang="zh">欢迎使用</desc>
   </programme>
   <programme start="20261227133000 +0800" channel="CGTN西语" stop="20261227134500 +0800">
@@ -71901,6 +71901,30 @@
   <programme start="20261226234700 +0800" channel="金色学堂" stop="20261226235959 +0800">
     <title lang="zh">课间休息百变丝巾(1)</title>
   </programme>
+  <programme start="20261227000000 +0800" channel="金色学堂" stop="20261227001900 +0800">
+    <title lang="zh">大医来了:探秘胆囊腺肌症</title>
+    <desc lang="zh">欢迎使用</desc>
+  </programme>
+  <programme start="20261227001900 +0800" channel="金色学堂" stop="20261227002700 +0800">
+    <title lang="zh">课间休息、百变丝巾(1)</title>
+    <desc lang="zh">欢迎使用</desc>
+  </programme>
+  <programme start="20261227002700 +0800" channel="金色学堂" stop="20261227003000 +0800">
+    <title lang="zh">课间休息、烹饪:水果蛋糕</title>
+    <desc lang="zh">欢迎使用</desc>
+  </programme>
+  <programme start="20261227003000 +0800" channel="金色学堂" stop="20261227005500 +0800">
+    <title lang="zh">中国舞(3)</title>
+    <desc lang="zh">欢迎使用</desc>
+  </programme>
+  <programme start="20261227005500 +0800" channel="金色学堂" stop="20261227010300 +0800">
+    <title lang="zh">课间休息、家庭花卉养护(7)</title>
+    <desc lang="zh">欢迎使用</desc>
+  </programme>
+  <programme start="20261227010300 +0800" channel="金色学堂" stop="20261227010900 +0800">
+    <title lang="zh">课间休息、家庭花卉养护(6):榕树</title>
+    <desc lang="zh">欢迎使用</desc>
+  </programme>
   <programme start="20261227010900 +0800" channel="金色学堂" stop="20261227014300 +0800">
     <title lang="zh">跟我轻松学二胡第三课</title>
     <desc lang="zh">欢迎使用</desc>
@@ -72075,46 +72099,6 @@
   </programme>
   <programme start="20261227112800 +0800" channel="金色学堂" stop="20261227113400 +0800">
     <title lang="zh">课间休息、百变丝巾(2)</title>
-    <desc lang="zh">欢迎使用</desc>
-  </programme>
-  <programme start="20261227113400 +0800" channel="金色学堂" stop="20261227114000 +0800">
-    <title lang="zh">课间休息、家庭安全小常识(3)</title>
-    <desc lang="zh">欢迎使用</desc>
-  </programme>
-  <programme start="20261227114000 +0800" channel="金色学堂" stop="20261227120500 +0800">
-    <title lang="zh">咖啡时光(2)</title>
-    <desc lang="zh">欢迎使用</desc>
-  </programme>
-  <programme start="20261227120500 +0800" channel="金色学堂" stop="20261227121200 +0800">
-    <title lang="zh">课间休息、家庭花卉养护(9):文竹</title>
-    <desc lang="zh">欢迎使用</desc>
-  </programme>
-  <programme start="20261227121200 +0800" channel="金色学堂" stop="20261227121900 +0800">
-    <title lang="zh">课间休息、家庭花卉养护:月季花</title>
-    <desc lang="zh">欢迎使用</desc>
-  </programme>
-  <programme start="20261227121900 +0800" channel="金色学堂" stop="20261227123900 +0800">
-    <title lang="zh">生活好技艺:茶艺美学(8)</title>
-    <desc lang="zh">欢迎使用</desc>
-  </programme>
-  <programme start="20261227123900 +0800" channel="金色学堂" stop="20261227124900 +0800">
-    <title lang="zh">课间休息、百变丝巾(1)</title>
-    <desc lang="zh">欢迎使用</desc>
-  </programme>
-  <programme start="20261227124900 +0800" channel="金色学堂" stop="20261227125700 +0800">
-    <title lang="zh">课间休息、百变丝巾(5)</title>
-    <desc lang="zh">欢迎使用</desc>
-  </programme>
-  <programme start="20261227125700 +0800" channel="金色学堂" stop="20261227130000 +0800">
-    <title lang="zh">课间休息、烹饪:水果蛋糕</title>
-    <desc lang="zh">欢迎使用</desc>
-  </programme>
-  <programme start="20261227130000 +0800" channel="金色学堂" stop="20261227132200 +0800">
-    <title lang="zh">收纳整理(12):当整理师来敲门</title>
-    <desc lang="zh">欢迎使用</desc>
-  </programme>
-  <programme start="20261227132200 +0800" channel="金色学堂" stop="20261227133000 +0800">
-    <title lang="zh">课间休息、百变丝巾(5)</title>
     <desc lang="zh">欢迎使用</desc>
   </programme>
   <programme start="20261227133000 +0800" channel="金色学堂" stop="20261227134000 +0800">
